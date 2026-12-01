@@ -1,0 +1,17 @@
+PASSWORD STRENGTH ANALYZER - SAMPLE OUTPUT
+
+Strength: STRONG (7/7 checks)
+
+Password checks:
+✓ At least 12 characters
+✓ Uppercase letter
+✓ Lowercase letter
+✓ Number
+✓ Special character
+✓ Not a common password
+✓ No four repeated characters
+
+Suggestions:
+• Good! This password passes the basic checks.
+
+Output varies based on the entered test password.
